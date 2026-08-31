@@ -1,0 +1,2 @@
+Welcome to the Suplya_Student_Market_Place wiki!
+Project Description: A collaborative marketplace platform designed to connect students with fellow peers who sell products or offer services. This project enables students to showcase their offerings, discover affordable solutions within their community, and build a supportive ecosystem of entrepreneurship on campus. Features include user authentication, product/service listings, search and filter options, secure communication between buyers and sellers, and a simple, student-friendly interface.
